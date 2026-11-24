@@ -1,0 +1,12 @@
+{
+  "name": "Coral",
+  "source": "https://coralproject.net/",
+  "docker_image": "bgulla/coral:latest",
+  "version": "latest",
+  "repository": "https://github.com/waskevin/tnas-app-coral",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "submission_status": "not_submitted"
+}

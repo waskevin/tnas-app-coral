@@ -1,0 +1,6 @@
+services:
+  coral:
+    image: bgulla/coral:latest
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
