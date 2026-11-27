@@ -1,7 +1,7 @@
 {
   "name": "Coral",
   "source": "https://coralproject.net/",
-  "docker_image": "bgulla/coral:latest",
+  "docker_image": "coralproject/talk:9.11.8",
   "version": "latest",
   "repository": "https://github.com/waskevin/tnas-app-coral",
   "architectures": [

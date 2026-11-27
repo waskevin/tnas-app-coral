@@ -1,6 +1,24 @@
 services:
   coral:
-    image: bgulla/coral:latest
+    image: coralproject/talk:9.11.8
     restart: unless-stopped
+    depends_on:
+      - mongo
+      - redis
+    ports:
+      - "5000:5000"
     environment:
       TZ: Asia/Shanghai
+      MONGODB_URI: mongodb://mongo:27017/coral
+      REDIS_URI: redis://redis:6379
+      SIGNING_SECRET: change-this-signing-secret
+  mongo:
+    image: mongo:4.2
+    restart: unless-stopped
+    volumes:
+      - ./data/mongo:/data/db
+  redis:
+    image: redis:3.2
+    restart: unless-stopped
+    volumes:
+      - ./data/redis:/data
