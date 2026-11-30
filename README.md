@@ -1,5 +1,7 @@
 # Coral for TerraMaster TOS
 
+用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+
 ## 应用信息
 
 - 上游项目：https://coralproject.net/
