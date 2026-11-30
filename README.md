@@ -1,6 +1,5 @@
 # Coral for TerraMaster TOS
 
-
 ## 应用信息
 
 - 上游项目：https://coralproject.net/
@@ -16,8 +15,6 @@ docker compose up -d
 编排包含 MongoDB 4.2 和 Redis 3.2 依赖，服务监听 5000 端口；部署前请把 `SIGNING_SECRET` 替换为随机值。仓库不包含真实凭证。
 
 官方安装说明：https://docs.coralproject.net/
-
-## 状态
 
 ## 应用简介
 
