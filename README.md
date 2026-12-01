@@ -14,7 +14,7 @@
 docker compose up -d
 ```
 
-编排包含 MongoDB 4.2 和 Redis 3.2 依赖，服务监听 5000 端口；部署前请把 `SIGNING_SECRET` 替换为随机值。仓库不包含真实凭证。
+编排包含 MongoDB 4.2 和 Redis 3.2 依赖，服务监听 5000 端口；安装时必须在 TOS 应用设置中提供 `CORAL_SIGNING_SECRET`，使用强随机值。仓库不包含默认或真实凭证。
 
 官方安装说明：https://docs.coralproject.net/
 

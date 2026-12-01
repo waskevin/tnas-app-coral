@@ -11,7 +11,7 @@ services:
       TZ: Asia/Shanghai
       MONGODB_URI: mongodb://mongo:27017/coral
       REDIS_URI: redis://redis:6379
-      SIGNING_SECRET: change-this-signing-secret
+      SIGNING_SECRET: ${CORAL_SIGNING_SECRET:?set in TOS app settings}
   mongo:
     image: mongo:4.2
     restart: unless-stopped
